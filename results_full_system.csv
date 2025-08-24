@@ -1,0 +1,6 @@
+timestamp,username,role,filename,decision,reason,trust_score,latency_ms
+2025-08-24T12:30:51.374531,vaibhavgupta,patient,public_memo.txt,GRANTED,SUCCESS,0.5000,16.57
+2025-08-24T12:31:43.486932,vaibhavgupta,patient,sensitive_report.pdf,DENIED,LOW_TRUST,0.6667,13.17
+2025-08-24T12:31:52.330544,vaibhavgupta,patient,public_memo.txt,GRANTED,SUCCESS,0.5714,14.52
+2025-08-24T12:31:58.054100,vaibhavgupta,patient,public_memo.txt,GRANTED,SUCCESS,0.6667,14.18
+2025-08-24T12:32:02.486555,vaibhavgupta,patient,sensitive_report.pdf,GRANTED,SUCCESS,0.7273,16.86

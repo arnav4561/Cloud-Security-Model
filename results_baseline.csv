@@ -1,0 +1,3 @@
+timestamp,username,role,filename,decision,reason,trust_score,latency_ms
+2025-08-24T12:27:12.307868,yatingogia,doctor,doctor_report.txt,GRANTED,SUCCESS,0.0000,0.00
+2025-08-24T12:27:12.986290,yatingogia,doctor,admin_manual.pdf,DENIED,ROLE_MISMATCH,0.0000,0.00
